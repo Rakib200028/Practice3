@@ -1,0 +1,13 @@
+.row{
+    background-color: aqua;
+    height: 170px;
+    margin-bottom: 20px;
+}
+.row div{
+    background: rgb(255, 0, 119);
+    padding: 10px;
+    text-align: center;
+    color: black;
+    border: 1px solid navy;
+    font-weight: bold;
+}
